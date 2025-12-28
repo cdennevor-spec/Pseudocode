@@ -1,0 +1,10 @@
+When was your last shower? > 4
+Do you sweat a lot? | yes
+Did you workout recently? | yes
+
+IF the user has now showered in the last four days
+	tell the user "You need to shower"
+If the user sweats a lot 
+	tell the user "You really need to shower"
+If the user has worked out recently
+	tell the user "You need to go shower"
